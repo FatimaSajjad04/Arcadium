@@ -36,7 +36,11 @@ This project was developed as part of **CS-341: Computer Organization and Assemb
 ---
 
 
-https://github.com/user-attachments/assets/724dccfe-c709-45e8-851d-4f8c61925f7d
+
+
+https://github.com/user-attachments/assets/acbd2d87-c734-44df-85b8-959021c0cf45
+
+
 
 
 ##  Project Structure
